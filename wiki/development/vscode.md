@@ -35,7 +35,13 @@ Extensions
 * Typos spell checker
 
 
+Project Manager
+---------------
+https://github.com/alefragnani/vscode-project-manager
 
+```json
+	"projectManager.git.showBranchName": "always",
+```
 
 Material-icon-theme
 -------------------
