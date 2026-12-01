@@ -28,6 +28,7 @@ Currently working on:
 
 
 Recently done:
+* `screensaver`			- project-data 0.5.0
 * `silverdata-js`		- project-data 0.0.1
 * `medit`				- project-data & sundries [v0.3.0](<../medit/[project]/v0/0.3 - project data.md>)
 * `html-common`			- project-data release [v0.4.0](<../html-common/[project]/v0/0.4 - project data.md>)

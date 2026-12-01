@@ -13,8 +13,8 @@ Have a standard project data format for ldpercy.github.io to fetch from.
 * [x] 2026-11-19	`html-common`		v0.4.0
 * [x] 2026-11-24	`medit`				v0.3.0
 * [x] 2026-11-25	`silverdata-js`		v0.0.1
+* [x] 2026-12-01	`screensaver`		v0.5.0
 * [ ] `thought cloud`
-* [ ] `screensaver`
 * [ ] `turtle`
 * [ ] `yearclock`
 * [ ] `ldpercy.github.io`
@@ -120,5 +120,5 @@ NB the deployment path for silverdata-js is actually `silver-language.github.io/
 
 
 
-Screensaver [screensaver - project data](<../../screensaver/[project]/0.5 - project-data.md>)
+Screensaver done & released: [screensaver - project data](<../../screensaver/[project]/v0/v0.5 - project-data.md>)
 
