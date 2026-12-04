@@ -28,6 +28,7 @@ Currently working on:
 
 
 Recently done:
+* `thought-cloud`		- project-data 0.0.2
 * `screensaver`			- project-data 0.5.0
 * `silverdata-js`		- project-data 0.0.1
 * `medit`				- project-data & sundries [v0.3.0](<../medit/[project]/v0/0.3 - project data.md>)
@@ -37,6 +38,6 @@ Recently done:
 * `year-clock`			- [v2.3.0](<../year-clock/[task]/v2/2.3 - common styles.md>) - common styles
 * `screeensaver`		- [v0.4.0](<../screensaver/[task]/v0/v0.4 - common styles.md>) - common styles
 * `worm-farm`			- 0.3.0 - common styles
-* `thought-cloud`		- 0.0.1 - common styles
+
 
 

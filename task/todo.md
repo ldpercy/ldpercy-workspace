@@ -47,8 +47,7 @@ Take it out for now, do some experimenting to see if it can be made to work.
 In progress
 -----------
 
-* `medit`				project-data merge and release
-* `screensaver`			project-data merge and release
+
 * `ldpercy.github.io`	project-data preparation
 * `silver`				[start on a js silver-data lib](../../silver-language/silverdata-js/readme.md)
 * `regex`				Regex visualiser: regexper
@@ -61,6 +60,8 @@ In progress
 
 Done
 ----
+* `medit`			project-data merge and release
+* `screensaver`		project-data merge and release
 * `html-common`		v0.4 release for project-data
 * `js`				linting with https://quick-lint-js.com/	https://github.com/quick-lint/quick-lint-js
 * `html-copmmon`	[common styles](<done/2026-05-21 - common styles.md>)

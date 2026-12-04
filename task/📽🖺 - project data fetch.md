@@ -14,7 +14,7 @@ Have a standard project data format for ldpercy.github.io to fetch from.
 * [x] 2026-11-24	`medit`				v0.3.0
 * [x] 2026-11-25	`silverdata-js`		v0.0.1
 * [x] 2026-12-01	`screensaver`		v0.5.0
-* [ ] `thought cloud`
+* [x] 2026-12-04 	`thought cloud`		v0.0.2
 * [ ] `turtle`
 * [ ] `yearclock`
 * [ ] `ldpercy.github.io`
@@ -36,7 +36,7 @@ Need to add something like this to the root of each project:
 {
 	"name"			: "",
 	"description"	: "",
-	"repository"	: "",
+	"repository"ng replays commit's one at a time, keep this in mind if you find yourself fixing the same conflict over and over again (there are t	: "",
 	"version"		: "",
 	"commit"		: "",
 	"date"			: "",
@@ -123,4 +123,12 @@ I'm umming and ahhing about thought-cloud - not sure what the future holds for t
 I'd still like to work on it for fun, but if I do find something out there that really nails the idea then it could get abandoned.
 
 For now though, next to go.
+0.0.2 done
+
+
+
+Turtle and year-clock
+---------------------
+
+These are the important ones, bit more careful for these.
 
