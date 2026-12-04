@@ -1,0 +1,6 @@
+### Editors
+# eclipse
+.project
+.settings
+# kdev
+.kdev4

@@ -109,16 +109,18 @@ Done: [version 0.4.0](<../../html-common/[project]/v0/0.4 - project data.md>)
 
 Next to go will be medit, silverdata-js & screensaver - they're lowish priority/risk, not too concerned about bugs in those.
 
-* I'm umming and ahhing about thought-cloud - not sure what the future holds for that project as it's really the sort of thing that's been done before & better loads of times.
-I'd still like to work on it for fun, but if I do find something out there that really nails the idea then it could get abandoned.
-
 
 Medit done & released: [0.3 - project data](<../../medit/[project]/v0/0.3 - project data.md>)
 
 silverdata-js - [0.0.1 released](<../../silver-language/silverdata-js/[project]/🎁🐣 - initial work.md>)
 NB the deployment path for silverdata-js is actually `silver-language.github.io/silverdata-js/` so will need to work out some things for this path...
 
-
-
 Screensaver done & released: [screensaver - project data](<../../screensaver/[project]/v0/v0.5 - project-data.md>)
+
+### thought-cloud
+
+I'm umming and ahhing about thought-cloud - not sure what the future holds for that project as it's really the sort of thing that's been done before & better loads of times.
+I'd still like to work on it for fun, but if I do find something out there that really nails the idea then it could get abandoned.
+
+For now though, next to go.
 
