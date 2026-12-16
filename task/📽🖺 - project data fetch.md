@@ -15,7 +15,7 @@ Have a standard project data format for ldpercy.github.io to fetch from.
 * [x] 2026-11-25	`silverdata-js`		v0.0.1
 * [x] 2026-12-01	`screensaver`		v0.5.0
 * [x] 2026-12-04 	`thought cloud`		v0.0.2
-* [ ] `turtle`
+* [x] 2026-12-16	`turtle`			v2.4.0
 * [ ] `yearclock`
 * [ ] `ldpercy.github.io`
 
@@ -132,3 +132,5 @@ Turtle and year-clock
 
 These are the important ones, bit more careful for these.
 
+
+Yearclock done

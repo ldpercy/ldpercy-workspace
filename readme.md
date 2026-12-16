@@ -28,6 +28,7 @@ Currently working on:
 
 
 Recently done:
+* `year-clock`			- project-data v2.4.0
 * `thought-cloud`		- project-data 0.0.2
 * `screensaver`			- project-data 0.5.0
 * `silverdata-js`		- project-data 0.0.1
@@ -35,7 +36,6 @@ Recently done:
 * `html-common`			- project-data release [v0.4.0](<../html-common/[project]/v0/0.4 - project data.md>)
 * `ldpercy.github.io`	- conversion to html page
 * `turtle`				- [v0.14.0](<../turtle/[task]/v0/0.14.0 - common styles.md>) - common styles
-* `year-clock`			- [v2.3.0](<../year-clock/[task]/v2/2.3 - common styles.md>) - common styles
 * `screeensaver`		- [v0.4.0](<../screensaver/[task]/v0/v0.4 - common styles.md>) - common styles
 * `worm-farm`			- 0.3.0 - common styles
 
