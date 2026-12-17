@@ -15,8 +15,8 @@ Have a standard project data format for ldpercy.github.io to fetch from.
 * [x] 2026-11-25	`silverdata-js`		v0.0.1
 * [x] 2026-12-01	`screensaver`		v0.5.0
 * [x] 2026-12-04 	`thought cloud`		v0.0.2
-* [x] 2026-12-16	`turtle`			v2.4.0
-* [ ] `yearclock`
+* [x] 2026-12-16	`yearclock`			v2.4.0
+* [ ] `turtle`
 * [ ] `ldpercy.github.io`
 
 
@@ -36,7 +36,7 @@ Need to add something like this to the root of each project:
 {
 	"name"			: "",
 	"description"	: "",
-	"repository"ng replays commit's one at a time, keep this in mind if you find yourself fixing the same conflict over and over again (there are t	: "",
+	"repository"	: "",
 	"version"		: "",
 	"commit"		: "",
 	"date"			: "",
@@ -133,4 +133,4 @@ Turtle and year-clock
 These are the important ones, bit more careful for these.
 
 
-Yearclock done
+Yearclock: [v2.4.0 done & released](<../../year-clock/[project]/v2/2.4 - project data.md>)
